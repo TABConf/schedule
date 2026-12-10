@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T05:55:11.960Z",
+  "generatedAt": "2026-12-10T22:26:25.231Z",
   "event": {
     "name": "TABConf 8",
     "start": "2026-10-12",
@@ -7,11 +7,11 @@
     "venue": "Georgia Tech Exhibition Hall, Atlanta"
   },
   "counts": {
-    "total": 83,
-    "scheduled": 71,
+    "total": 82,
+    "scheduled": 70,
     "unscheduled": 1,
     "floor": 11,
-    "stageMinutes": 2715
+    "stageMinutes": 2700
   },
   "clashes": [],
   "sessions": [
@@ -546,42 +546,6 @@
         }
       ],
       "summary": "Description What is this talk about? Muzi Works on off-grid mesh radios: what Meshtastic and MeshCore are, how a mesh network works without cell towers or internet, and how to get your own node running. Muzi Works also runs a hands-on mesh "
-    },
-    {
-      "number": 76,
-      "title": "Covenant Vault Designs",
-      "url": "https://github.com/TABConf/8.tabconf.com/issues/76",
-      "date": "2026-10-13",
-      "start": "12:15 PM",
-      "end": "12:30 PM",
-      "startMin": 735,
-      "endMin": 750,
-      "durationMin": 15,
-      "track": "stage",
-      "room": "Hacker room",
-      "roomFromLabel": true,
-      "speakers": [
-        {
-          "login": "PraneethGunas",
-          "name": "Praneeth G",
-          "avatarUrl": "https://avatars.githubusercontent.com/u/38702642?v=4"
-        }
-      ],
-      "labels": [
-        {
-          "name": "Accepted",
-          "color": "#0e8a16"
-        },
-        {
-          "name": "Talk or Demo",
-          "color": "#87a876"
-        },
-        {
-          "name": "hacker room",
-          "color": "#00acc1"
-        }
-      ],
-      "summary": "What is this talk about? Give us as many details as possible. This talk covers Bitcoin Möser-Eyal-Sirer type vaults, the different ways to construct such vaults using covenants, and the tradeoffs across the four covenant proposals CTV, CCV,"
     },
     {
       "number": 67,
